@@ -4,9 +4,9 @@ This document demonstrates a minimalist example of how to write a functional CHA
 ## Setting Up the Environment
 Before running this example, you need to have Python installed on your system.
 
-We recommend that you create a virtual environment to isolate the dependencies for this project. This prevents conflicts with other Python projects and keeps your system clean. You can do this using the built-in `venv` module in Python (explained beneath) or by using the tool `uv`. If you are new to virtual environments, you can check out our [guide on virtual environments](https://chap.dhis2.org/tech-intro/virtual-environments/).
+We recommend that you create a virtual environment to isolate the dependencies for this project. This prevents conflicts with other Python projects and keeps your system clean. You can do this using the built-in `venv` module in Python (explained beneath) or by using the tool `uv`. If you are new to virtual environments, you can check out our [guide on virtual environments](https://chap.dhis2.org/chap-modeling-platform/kigali-workshop/kigali-webinar-series/session-2/virtual-environments/).
 
-If you are on Windows, we assume you are using WSL ([see our terminal setup guide here](https://chap.dhis2.org/tech-intro/terminal/)).
+If you are on Windows, we assume you are using WSL ([see our terminal setup guide here](https://chap.dhis2.org/chap-modeling-platform/kigali-workshop/kigali-webinar-series/session-2/terminal/)).
 
 1. Create a virtual environment:
 ```bash
